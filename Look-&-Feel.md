@@ -5,7 +5,7 @@ Si guanyes, escapes de la mansió. Si perds, les bruixes t'enxampen i t'executen
 
 Fa ús de colors foscos com negre, gris i violeta, amb detalls de colors brillants i contrastants.
 
-### Paleta:
+## Paleta:
 -
 -
 -
